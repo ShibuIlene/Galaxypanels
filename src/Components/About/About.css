@@ -1,4 +1,4 @@
-.about{
+/* .about{
     margin: 100px auto;
     display: flex;
     flex-direction: row;
@@ -11,25 +11,25 @@
 .about-left{
     flex-basis: 40%;
     position: relative;
-}
-.about-right{
+} */
+/* .about-right{
     flex-basis: 55%;
-}
+} */
 
-.about-img{
-    width: 400px;
+/* .about-img{
+    width: 500px;
     border-radius: 10px;
-}
-.play-btn{
+} */
+/* .play-btn{
     width: 20%;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%,-50%);
     border-radius: 10px;
-}
+} */
 
-.about h1{
+/* .about h1{
     font-weight: 600;
     font-size: 16px;
     color: rgb(244, 137, 60);
@@ -44,4 +44,33 @@
     color: #555;
     max-width: 600px;
     margin-bottom: 15px;
+} */
+
+/* about css */
+
+.about-img{
+    width: 500px;
+    border-radius: 30px;
 }
+
+h1{
+    color: brown;
+}
+h2{
+    color: chocolate;
+}
+p{
+    color: rgb(64, 63, 63);
+    width: 500px;
+    
+}
+
+.about{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+

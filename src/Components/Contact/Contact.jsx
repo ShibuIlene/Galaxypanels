@@ -35,7 +35,7 @@ export const Contact = () => {
   return (
     <div className="contact" >
             <div className="contact-col">
-                <h3>Send us a message <img src={contactImg} alt="" /></h3>
+                <h3>Send us a message <img src={contactImg} alt="" /> </h3>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque consequuntur placeat cum sint fugit mollitia voluptatem minima rem pariatur voluptatibus!</p>
                 <ul>
                     <li>

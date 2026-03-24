@@ -29,7 +29,7 @@
 
 .slider ul{
     display: flex;
-    width: 200%;
+    width: 100%;
     overflow-x: hidden;
     transition: 0.5s;
 }
@@ -63,4 +63,8 @@
 .user-info h3{
     font-size: 18px;
     color: #684040;
+}
+
+.user-details p{
+    width: 200px;
 }

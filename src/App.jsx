@@ -16,14 +16,15 @@ const App = () => {
       <Navbar />
       <Hero />
       <div className="container">
-        <Title subTitle="Our Features" title="Features" />
+        <Title  title="Features" />
         <Features />
-        <About/>
-        <Title subTitle="Gallery" title="Products" />
+        <Title  title="About US" />
+        <About />
+        <Title  title="Gallery" />
         <Gallery/>
-        <Title subTitle="Testimonials" title="What People Say" />
+        <Title  title="Testimonials" />
 <Testimonials/>
-        <Title subTitle="Contact Us" title="Get In Touch" />
+        <Title  title="Get In Touch" />
         <Contact/>
         <Footer/>
 
